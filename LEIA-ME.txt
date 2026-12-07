@@ -1,0 +1,61 @@
+ADVOCACIA · RAFAEL MOURA — como usar esta página
+Página pronta para advogado ou escritório de advocacia. Todos os dados (nome, OAB, endereço, telefones, e-mail, Instagram) são FICTÍCIOS, só para demonstração.
+
+1. ABRIR
+   Dá para abrir com dois cliques no index.html, mas o ideal é usar um servidor
+   (no VS Code: extensão "Live Server" → botão direito no index.html → "Open with Live Server").
+
+2. WHATSAPP, NOME E HORÁRIO (um lugar só)
+   Abra js/main.js. Logo no começo tem o bloco NEGOCIO:
+     nome      → como a mensagem chama o advogado (ex.: "Dr. Rafael")
+     whatsapp  → só números, com 55 e DDD (ex.: 5511987654321)
+     horario   → dias abertos (0 = domingo ... 6 = sábado), hora que abre e que fecha
+   Todos os botões de WhatsApp usam esse número sozinhos. O texto do topo mostra
+   "Atendendo agora" ou "Fora do horário" conforme o horário.
+   As mensagens prontas de cada botão ficam no index.html, no "?text=" dos links.
+
+3. TEXTOS (tudo no index.html)
+   Use Ctrl+F para achar e trocar:
+     "Rafael Moura" / "Dr. Rafael" → nome do advogado ou do escritório
+     "OAB/SP 412.587"              → número da OAB (obrigatório na publicidade)
+     "Campinas" / "Centro"         → cidade e bairro
+     "Rua Barão de Jaguara, 1481"  → endereço (Sobre, rodapé e dados do Google no <head>)
+     "(62) 99161-6072" / "(19) 3232-4180" → telefones
+     "contato@rafaelmouraadv.com.br" → e-mail
+     "rafaelmoura.adv"             → @ do Instagram
+   Os comentários "TROQUE:" mostram os pontos que mais precisam de atenção.
+   Áreas de atuação: apague o <article class="area"> que o advogado não atende.
+
+4. ABERTURA E ANIMAÇÕES
+   A abertura anda com a rolagem: a balança se desenha, oscila e se equilibra, e três textos
+   se alternam (nome → áreas → chamada). Os textos ficam no index.html, nos blocos class="momento"
+   (data-de / data-ate = em que parte da rolagem cada um aparece, de 0 a 1).
+   Vídeo no fundo (opcional): no começo do js/main.js, bloco ABERTURA → frames.total = número de
+   quadros, com as imagens em assets/frames/desktop e assets/frames/mobile (f_0001.webp...).
+   Também animados: títulos que surgem palavra por palavra, luzes de fundo em parallax e o
+   destaque dourado que passeia pelas áreas (no celular vira carrossel com pontinhos).
+
+4b. NÚMEROS QUE SOBEM
+   <span data-conta="12">12</span> conta até o valor quando aparece na tela.
+   Troque o número nos DOIS lugares.
+
+5. FOTOS DO ADVOGADO
+   assets/hero.webp e hero-mobile.webp → foto que entra no fim do vídeo da abertura (computador / celular)
+   assets/advogado.webp                → foto em pé que se funde ao fundo no "Quem cuida do seu caso"
+   Salve a foto nova com o MESMO nome e ela entra no lugar (até ~300 KB cada).
+   As fotos de exemplo são do Unsplash (licença livre, fotógrafa Parastoo Maleki, unsplash.com/@blueswallow).
+   O vídeo da abertura (assets/frames/) veio do site de referência: só para demonstração.
+
+6. CORES E FONTES
+   No começo de css/style.css (bloco :root). O dourado é --ouro, o azul é --fundo.
+
+7. REGRAS DA OAB (Provimento 205/2021) — já respeitadas no modelo, mantenha assim:
+   - Sempre nome + número da OAB.
+   - Nada de preço, "consulta grátis", desconto ou promoção.
+   - Nada de promessa de resultado ("ganhe sua causa", "100% de êxito").
+   - Nada de depoimentos ou nomes de clientes, nem números de causas ganhas.
+   - Linguagem sóbria e informativa. As "Dúvidas comuns" são conteúdo informativo:
+     confira se valem para o estado e atualize quando a lei mudar.
+
+8. PUBLICAR
+   Envie a pasta site/ inteira para a hospedagem: Hostinger, Netlify, Vercel, GitHub Pages...

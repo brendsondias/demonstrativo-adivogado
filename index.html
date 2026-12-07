@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Dados fictícios de demonstração -->
+  <title>Rafael Moura · Advogado em Campinas | Cível, Trabalhista e Criminal</title>
+  <meta name="description" content="Advogado em Campinas. Atendimento direto nas áreas cível, trabalhista, criminal, família, previdenciário e correspondência jurídica.">
+  <meta name="theme-color" content="#021d35">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rafael Moura · Advogado">
+  <meta property="og:description" content="Atendimento direto com o advogado, do primeiro contato às orientações sobre o seu caso.">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Rafael Moura Advocacia",
+    "address": { "@type": "PostalAddress", "streetAddress": "Rua Barão de Jaguara, 1481, sala 304", "addressLocality": "Campinas", "addressRegion": "SP" },
+    "telephone": "+55-19-3232-4180",
+    "areaServed": "Campinas e região"
+  }
+  </script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo" id="topo">
+    <a class="topo__marca" href="#inicio" aria-label="Rafael Moura Advogado, início">
+      <svg class="monograma" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="3"/><path d="M11 29V11l9 11 9-11v18"/></svg>
+      <span>Rafael Moura</span>
+    </a>
+    <nav class="topo__nav" aria-label="Navegação principal">
+      <a href="#atuacao">Atuação</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#atendimento">Atendimento</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="botao botao--linha topo__cta" href="#contato">Fale comigo</a>
+    <button class="topo__menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-movel"><span></span><span></span></button>
+  </header>
+
+  <nav class="menu-movel" id="menu-movel" aria-label="Navegação mobile" hidden>
+    <a href="#atuacao">Áreas de atuação</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#atendimento">Como funciona</a>
+    <a href="#duvidas">Dúvidas</a>
+    <a href="#contato">Fale comigo</a>
+  </nav>
+
+  <main id="conteudo">
+
+    <!-- ================= ABERTURA (anda com a rolagem) =================
+         Cada .momento aparece numa faixa da rolagem (data-de / data-ate, de 0 a 1).
+         A balança se desenha conforme a pessoa rola. Se houver quadros de vídeo
+         (ABERTURA.frames no js/main.js), o vídeo toca no fundo e a balança entra no fim. -->
+    <section class="cine" id="inicio" aria-label="Apresentação">
+      <div class="cine__palco">
+        <canvas class="cine__canvas" aria-hidden="true"></canvas>
+        <!-- TROQUE: foto da abertura (assets/hero.webp e hero-mobile.webp). Entra no fim do vídeo. -->
+        <div class="cine__foto" role="img" aria-label="Rafael Moura, advogado, sentado à mesa no escritório"></div>
+        <div class="cine__cena" aria-hidden="true">
+          <div class="cine__grade"></div>
+          <svg class="balanca" viewBox="0 0 400 460" fill="none">
+            <circle class="b-aro" cx="200" cy="200" r="178" pathLength="1"/>
+            <circle class="b-aro b-aro--2" cx="200" cy="200" r="150" pathLength="1"/>
+            <path class="b" style="--i:0" d="M200 64v318" pathLength="1"/>
+            <path class="b" style="--i:1" d="M200 58a9 9 0 1 1 0 .1" pathLength="1"/>
+            <g class="balanca__braco">
+              <path class="b" style="--i:2" d="M70 112c40-14 90-18 130-18s90 4 130 18" pathLength="1"/>
+              <g class="balanca__prato balanca__prato--e">
+                <path class="b" style="--i:3" d="M82 112 46 226M82 112l36 114" pathLength="1"/>
+                <path class="b" style="--i:4" d="M36 226h92c0 26-20 44-46 44s-46-18-46-44Z" pathLength="1"/>
+              </g>
+              <g class="balanca__prato balanca__prato--d">
+                <path class="b" style="--i:3" d="M318 112l-36 114M318 112l36 114" pathLength="1"/>
+                <path class="b" style="--i:4" d="M272 226h92c0 26-20 44-46 44s-46-18-46-44Z" pathLength="1"/>
+              </g>
+            </g>
+            <path class="b" style="--i:5" d="M168 382h64M146 404h108l-12-22h-84Z" pathLength="1"/>
+            <path class="b" style="--i:6" d="M120 426h160" pathLength="1"/>
+          </svg>
+        </div>
+        <div class="cine__luz cine__luz--a" data-vel="1" aria-hidden="true"></div>
+        <div class="cine__luz cine__luz--b" data-vel="-0.6" aria-hidden="true"></div>
+        <div class="cine__vinheta" aria-hidden="true"></div>
+
+        <div class="momento momento--primeiro" data-de="0" data-ate="0.26">
+          <div class="painel">
+            <p class="sobretitulo">Advogado · OAB/SP 412.587</p>
+            <h1 class="titulo-abertura">Rafael <em>Moura</em></h1>
+            <p class="hero__lead">Atendimento direto com o advogado, do primeiro contato às orientações sobre o seu caso.</p>
+            <p class="hero__status"><span class="ponto" data-status-ponto></span><span data-status>Seg. a sex., das 9h às 18h</span></p>
+          </div>
+        </div>
+        <div class="momento" data-de="0.34" data-ate="0.64">
+          <div class="painel">
+            <span class="rotulo">Áreas de atuação</span>
+            <p class="destaque destaque--lista">Cível<br>Trabalhista<br>Criminal<br>Família e Sucessões<br>Previdenciário</p>
+          </div>
+        </div>
+        <div class="momento" data-de="0.8" data-ate="1">
+          <div class="painel">
+            <p class="destaque">Explique o seu caso. A primeira conversa serve para entender o que está acontecendo.</p>
+            <div class="hero__acoes">
+              <a class="botao" data-whats href="https://wa.me/5562991616072?text=Ol%C3%A1%2C%20Dr.%20Rafael!%20Gostaria%20de%20falar%20sobre%20um%20caso.">Falar com o Dr. Rafael</a>
+              <a class="link-seta" href="#atuacao">Ver áreas de atuação</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="cine__dica" aria-hidden="true"><span></span>Role</div>
+      </div>
+    </section>
+
+    <!-- ================= ATUAÇÃO ================= -->
+    <section class="secao" id="atuacao" aria-labelledby="t-atuacao">
+      <div class="luz luz--quente" data-vel="1.1" style="--x: 6%; --y: 18%" aria-hidden="true"></div>
+      <div class="luz luz--fria" data-vel="-0.7" style="--x: 80%; --y: 62%" aria-hidden="true"></div>
+      <div class="container">
+        <header class="cabeca revelar">
+          <span class="numero">01</span>
+          <h2 id="t-atuacao">Áreas de <em>atuação</em></h2>
+          <p>Cada área começa com uma conversa para entender o que aconteceu e quais documentos existem.</p>
+        </header>
+
+        <div class="areas">
+          <article class="area revelar">
+            <svg class="area__icone" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 6h16l8 8v28H14Z"/><path d="M30 6v8h8M20 22h12M20 28h12M20 34h7"/></svg>
+            <h3>Cível</h3>
+            <p>Contratos, cobranças, indenizações e relações de consumo. Análise de documentos, negociação e ações judiciais e extrajudiciais.</p>
+            <a class="area__whats" data-whats href="https://wa.me/5562991616072?text=Ol%C3%A1%2C%20Dr.%20Rafael!%20Tenho%20uma%20d%C3%BAvida%20na%20%C3%A1rea%20c%C3%ADvel.">Falar sobre um caso cível</a>
+          </article>
+          <article class="area revelar">
+            <svg class="area__icone" viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="16" width="34" height="24" rx="2"/><path d="M18 16v-5h12v5M7 26h34M22 26v4h4v-4"/></svg>
+            <h3>Trabalhista</h3>
+            <p>Rescisão, verbas, horas extras e acordos. Orientação antes e durante o processo, para empregados e para empresas.</p>
+            <a class="area__whats" data-whats href="https://wa.me/5562991616072?text=Ol%C3%A1%2C%20Dr.%20Rafael!%20Tenho%20uma%20d%C3%BAvida%20trabalhista.">Falar sobre um caso trabalhista</a>
+          </article>
+          <article class="area revelar">
+            <svg class="area__icone" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5 8 11v11c0 10 7 18 16 21 9-3 16-11 16-21V11Z"/><path d="m17 24 5 5 9-10"/></svg>
+            <h3>Criminal</h3>
+            <p>Acompanhamento em delegacia, inquéritos e processos criminais, atuação em flagrantes, audiências e defesa técnica.</p>
+            <a class="area__whats" data-whats href="https://wa.me/5562991616072?text=Ol%C3%A1%2C%20Dr.%20Rafael!%20Preciso%20de%20orienta%C3%A7%C3%A3o%20criminal.">Falar sobre um caso criminal</a>
+          </article>
+          <article class="area revelar">
+            <svg class="area__icone" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 22 24 8l18 14"/><path d="M11 19v22h26V19"/><circle cx="20" cy="27" r="3"/><circle cx="29" cy="29" r="2.4"/><path d="M15 41c0-5 2-8 5-8s5 3 5 8M25 41c0-4 2-6 4-6s4 2 4 6"/></svg>
+            <h3>Família e Sucessões</h3>
+            <p>Divórcio, guarda, pensão alimentícia, inventários, testamentos e partilha de bens, com cuidado para reduzir o desgaste da família.</p>
+            <a class="area__whats" data-whats href="https://wa.me/5562991616072?text=Ol%C3%A1%2C%20Dr.%20Rafael!%20Tenho%20uma%20quest%C3%A3o%20de%20fam%C3%ADlia.">Falar sobre família</a>
+          </article>
+          <article class="area revelar">
+            <svg class="area__icone" viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="10" width="32" height="30" rx="2"/><path d="M8 18h32M16 6v8M32 6v8M15 26h6M27 26h6M15 33h6"/></svg>
+            <h3>Previdenciário</h3>
+            <p>Aposentadorias, auxílios por incapacidade, revisões de benefício e planejamento previdenciário, no INSS e na Justiça.</p>
+            <a class="area__whats" data-whats href="https://wa.me/5562991616072?text=Ol%C3%A1%2C%20Dr.%20Rafael!%20Tenho%20uma%20d%C3%BAvida%20sobre%20INSS.">Falar sobre INSS</a>
+          </article>
+          <article class="area revelar">
+            <svg class="area__icone" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 43s14-12 14-24a14 14 0 0 0-28 0c0 12 14 24 14 24Z"/><circle cx="24" cy="19" r="5"/></svg>
+            <h3>Correspondência Jurídica</h3>
+            <p>Audiências, protocolos, cópias e diligências para advogados e escritórios que precisam de apoio presencial na comarca.</p>
+            <a class="area__whats" data-whats href="https://wa.me/5562991616072?text=Ol%C3%A1%2C%20Dr.%20Rafael!%20Sou%20advogado(a)%20e%20preciso%20de%20uma%20dilig%C3%AAncia.">Pedir uma diligência</a>
+          </article>
+        </div>
+        <div class="carrossel-pontos" aria-label="Escolher área"></div>
+      </div>
+    </section>
+
+    <!-- ================= SOBRE ================= -->
+    <section class="secao sobre" id="sobre" aria-labelledby="t-sobre">
+      <div class="luz luz--quente" data-vel="0.8" style="--x: 62%; --y: 8%" aria-hidden="true"></div>
+      <!-- TROQUE: foto do advogado em pé (assets/advogado.webp). Ela se funde ao fundo pela direita. -->
+      <img class="arte arte--direita" src="assets/advogado.webp" alt="Rafael Moura, advogado, de terno escuro na biblioteca do escritório" width="1100" height="1650" loading="lazy">
+      <div class="container sobre__grade">
+        <div class="sobre__texto">
+          <header class="cabeca revelar">
+            <span class="numero">02</span>
+            <h2 id="t-sobre">Quem cuida do <em>seu caso</em></h2>
+          </header>
+          <p class="revelar">Sou Rafael Moura, advogado. Atuo nas áreas cível, trabalhista, criminal, família e previdenciário, e faço correspondência jurídica para colegas e escritórios.</p>
+          <p class="revelar">Acompanho cada caso pessoalmente e explico, em linguagem clara, cada etapa do processo, o que pode ser feito e quais são os riscos envolvidos. Você sabe com quem está falando do começo ao fim.</p>
+
+          <dl class="numeros revelar">
+            <div><dt><span data-conta="12">12</span>+</dt><dd>anos de advocacia</dd></div>
+            <div><dt><span data-conta="6">6</span></dt><dd>áreas de atuação</dd></div>
+            <div><dt>1:1</dt><dd>atendimento com o próprio advogado</dd></div>
+          </dl>
+
+          <div class="sobre__local revelar">
+            <div>
+              <span class="rotulo">Escritório</span>
+              <!-- TROQUE: endereço -->
+              <p>Rua Barão de Jaguara, 1481, sala 304<br>Centro · Campinas/SP</p>
+              <a class="link-seta" href="https://maps.google.com/?q=Rua%20Bar%C3%A3o%20de%20Jaguara%201481%20Campinas%20SP" target="_blank" rel="noopener">Abrir no Google Maps</a>
+            </div>
+            <div>
+              <span class="rotulo">Atendimento</span>
+              <p>Presencial com hora marcada<br>e on-line por videochamada</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ATENDIMENTO ================= -->
+    <section class="secao atendimento" id="atendimento" aria-labelledby="t-atend">
+      <div class="luz luz--quente" data-vel="0.9" style="--x: 28%; --y: 30%" aria-hidden="true"></div>
+      <div class="container">
+        <header class="cabeca revelar">
+          <span class="numero">03</span>
+          <h2 id="t-atend">Como funciona o <em>atendimento</em></h2>
+        </header>
+        <ol class="passos" style="--progresso:0">
+          <li class="passo revelar">
+            <span class="passo__n">I</span>
+            <h3>Primeiro contato</h3>
+            <p>Você explica a situação pelo WhatsApp, por telefone ou pelo formulário deste site.</p>
+          </li>
+          <li class="passo revelar">
+            <span class="passo__n">II</span>
+            <h3>Análise do caso</h3>
+            <p>Avalio os documentos e as informações e explico os caminhos possíveis, com seus riscos e prazos.</p>
+          </li>
+          <li class="passo revelar">
+            <span class="passo__n">III</span>
+            <h3>Orientação e próximos passos</h3>
+            <p>Você decide como seguir, sabendo o que esperar de cada etapa. Os honorários são combinados por escrito antes de começar.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= DÚVIDAS ================= -->
+    <section class="secao duvidas" id="duvidas" aria-labelledby="t-duvidas">
+      <div class="luz luz--fria" data-vel="-0.8" style="--x: 12%; --y: 50%" aria-hidden="true"></div>
+      <div class="container">
+        <header class="cabeca revelar">
+          <span class="numero">04</span>
+          <h2 id="t-duvidas">Dúvidas <em>comuns</em></h2>
+          <p>Respostas gerais, para você se orientar. Cada caso tem detalhes próprios, por isso vale sempre conversar antes de decidir.</p>
+        </header>
+        <div class="cartas">
+          <button class="carta revelar" aria-pressed="false">
+            <span class="carta__frente"><span class="rotulo">Trabalhista</span><strong>Saí do emprego. Até quando posso entrar com ação?</strong><span class="carta__virar">Ver resposta</span></span>
+            <span class="carta__verso">Em regra, até 2 anos depois do fim do contrato, cobrando os direitos dos últimos 5 anos. Quanto antes você procurar orientação, mais tempo do contrato pode ser discutido.</span>
+          </button>
+          <button class="carta revelar" aria-pressed="false">
+            <span class="carta__frente"><span class="rotulo">Família</span><strong>Divórcio pode ser feito em cartório?</strong><span class="carta__virar">Ver resposta</span></span>
+            <span class="carta__verso">Sim, quando é consensual e as questões dos filhos menores, se houver, já estão resolvidas. É preciso advogado mesmo no cartório. Em geral é mais rápido que o processo judicial.</span>
+          </button>
+          <button class="carta revelar" aria-pressed="false">
+            <span class="carta__frente"><span class="rotulo">Criminal</span><strong>Um familiar foi preso. O que fazer primeiro?</strong><span class="carta__virar">Ver resposta</span></span>
+            <span class="carta__verso">Ele tem direito de ficar em silêncio e de falar com um advogado. A audiência de custódia costuma acontecer em até 24 horas, por isso o contato com o advogado deve ser o mais rápido possível.</span>
+          </button>
+          <button class="carta revelar" aria-pressed="false">
+            <span class="carta__frente"><span class="rotulo">Previdenciário</span><strong>O INSS negou meu benefício. E agora?</strong><span class="carta__virar">Ver resposta</span></span>
+            <span class="carta__verso">Dá para recorrer no próprio INSS em até 30 dias ou levar o caso à Justiça. Guarde a carta de indeferimento e os laudos: é por eles que a análise começa.</span>
+          </button>
+          <button class="carta revelar" aria-pressed="false">
+            <span class="carta__frente"><span class="rotulo">Cível</span><strong>Preciso de advogado no Juizado Especial?</strong><span class="carta__virar">Ver resposta</span></span>
+            <span class="carta__verso">Em causas de até 20 salários mínimos, não é obrigatório. Mesmo assim, ter orientação ajuda a pedir o que é cabível e a não perder prazos ou provas.</span>
+          </button>
+          <button class="carta revelar" aria-pressed="false">
+            <span class="carta__frente"><span class="rotulo">Primeira conversa</span><strong>O que levar para a primeira conversa?</strong><span class="carta__virar">Ver resposta</span></span>
+            <span class="carta__verso">Documento com foto, comprovante de endereço e tudo o que tiver sobre o caso: contratos, mensagens, laudos, cartas e datas importantes anotadas.</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTATO (painel único central, como na referência) ================= -->
+    <section class="secao contato" id="contato" aria-labelledby="t-contato">
+      <div class="luz luz--quente" data-vel="1" style="--x: 72%; --y: 14%" aria-hidden="true"></div>
+      <svg class="contato__marca" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="3"/><path d="M11 29V11l9 11 9-11v18"/></svg>
+      <div class="container">
+        <div class="painel painel--form revelar">
+          <span class="numero">05</span>
+          <h2 id="t-contato">Fale comigo</h2>
+          <p class="painel__texto">Conte brevemente o que aconteceu e como prefere ser contatado. Documentos e dados sensíveis ficam para a nossa conversa, não envie por aqui.</p>
+          <!-- TROQUE: contatos -->
+          <ul class="contatos">
+            <li><span>WhatsApp</span><a data-whats href="https://wa.me/5562991616072">62 99161-6072</a></li>
+            <li><span>Telefone</span><a href="tel:+551932324180">19 3232-4180</a></li>
+            <li class="contato-email"><span>E-mail</span><a href="mailto:contato@rafaelmouraadv.com.br">contato@<wbr>rafaelmouraadv.com.br</a></li>
+            <li><span>Redes sociais</span>
+              <div class="redes">
+                <a class="rede" href="https://www.instagram.com/rafaelmoura.adv/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Rafael Moura (abre em nova aba)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg>Instagram</a>
+                <a class="rede" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Rafael Moura (abre em nova aba)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10.5v6M8 7.4v.1M12 16.5v-6M12 13.4c0-1.8 1-2.9 2.4-2.9s2.1 1 2.1 2.8v3.2"/></svg>LinkedIn</a>
+              </div>
+            </li>
+          </ul>
+          <form class="form" id="form-caso" novalidate>
+            <div class="campo">
+              <label for="f-nome">Nome</label>
+              <input id="f-nome" name="nome" autocomplete="name" required>
+            </div>
+            <div class="campo">
+              <label for="f-email">E-mail</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="campo">
+              <label for="f-tel">WhatsApp</label>
+              <input id="f-tel" name="telefone" type="tel" autocomplete="tel" inputmode="tel" required>
+            </div>
+            <div class="campo">
+              <label for="f-area">Assunto</label>
+              <select id="f-area" name="area">
+                <option>Cível</option>
+                <option>Trabalhista</option>
+                <option>Criminal</option>
+                <option>Direito de Família e Sucessões</option>
+                <option>Direito Previdenciário</option>
+                <option>Correspondência Jurídica</option>
+                <option>Outro</option>
+              </select>
+            </div>
+            <div class="campo campo--inteiro">
+              <label for="f-msg">O que aconteceu?</label>
+              <textarea id="f-msg" name="mensagem" rows="4" maxlength="800"></textarea>
+            </div>
+            <button type="submit" class="botao campo--inteiro">Enviar</button>
+            <p class="form-status campo--inteiro" role="status" aria-live="polite"></p>
+            <p class="form-nota campo--inteiro">Seus dados são usados só para responder a este contato.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__grade">
+      <div>
+        <a class="topo__marca" href="#inicio">
+          <svg class="monograma" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="3"/><path d="M11 29V11l9 11 9-11v18"/></svg>
+          <span>Rafael Moura</span>
+        </a>
+        <p class="rodape__oab">Advogado · OAB/SP 412.587</p>
+      </div>
+      <div>
+        <span class="rotulo">Endereço</span>
+        <p>Rua Barão de Jaguara, 1481, sala 304<br>Centro · Campinas/SP</p>
+      </div>
+      <div>
+        <span class="rotulo">Horário</span>
+        <p>Segunda a sexta, 9h às 18h<br>Sábado com hora marcada</p>
+      </div>
+      <div>
+        <span class="rotulo">Contato</span>
+        <p><a data-whats href="https://wa.me/5562991616072">(62) 99161-6072</a><br><a href="mailto:contato@rafaelmouraadv.com.br">contato@rafaelmouraadv.com.br</a></p>
+      </div>
+    </div>
+    <div class="container rodape__base">
+      <p>© <span data-ano>2026</span> Rafael Moura Advocacia. Conteúdo informativo, não substitui a análise individual do caso.</p>
+      <a href="#inicio">Voltar ao topo</a>
+    </div>
+  </footer>
+
+  <a class="whats-flutuante" data-whats href="https://wa.me/5562991616072?text=Ol%C3%A1%2C%20Dr.%20Rafael!%20Vim%20pelo%20site." aria-label="Conversar no WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg>
+  </a>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
